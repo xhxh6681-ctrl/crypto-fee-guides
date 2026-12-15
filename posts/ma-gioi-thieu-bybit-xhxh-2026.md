@@ -20,7 +20,7 @@
 3. Nhìn xuống ngay dưới ô mật khẩu, chạm vào dòng **Mã giới thiệu (Không bắt buộc)** để mở rộng khung nhập.
 4. Nhập chính xác **XHXH** viết hoa, đảm bảo không dính ký tự trắng ở đầu hoặc cuối.
 5. Nhập mã xác thực gửi về email/SMS để hoàn tất tạo tài khoản.
-6. Tiến hành xác minh danh tính (KYC) và bật bảo mật 2FA trước khi nạp tiền. Bạn có thể xem thêm hướng dẫn chi tiết bản tiếng Anh tại [how to enter a Bybit referral code](https://rentry.org/vpk2ocoy) và bài tổng hợp [Bybit referral code XHXH](https://youtube.com/shorts/xlJDWxOdFck).
+6. Tiến hành xác minh danh tính (KYC) và bật bảo mật 2FA trước khi nạp tiền. Bạn có thể xem thêm hướng dẫn chi tiết bản tiếng Anh tại [how to enter a Bybit referral code](https://hackmd.io/5c_8xynPSCqKIj0uriQ7-w) và bài tổng hợp [Bybit referral code XHXH](https://hackmd.io/GmhLPZxtSZGBkICGtQ5f7Q).
 
 ## Cách Tính Hoàn Phí & Lưu Ý Khi Đối Soát
 
