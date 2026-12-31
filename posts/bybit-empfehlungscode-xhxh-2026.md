@@ -22,13 +22,13 @@ Am schnellsten vermeidest du Tippfehler über den [vorbelegten Registrierungslin
 3. Tippe unter dem Passwortfeld auf die eingeklappte Zeile **Empfehlungscode (Optional)**, damit sich das Textfeld öffnet.
 4. Trage dort **XHXH** exakt in Großbuchstaben ein und prüfe, dass davor oder dahinter kein Leerzeichen steht.
 5. Bestätige deine E-Mail-Adresse oder SMS-PIN, um das Konto anzulegen.
-6. Schließe vor der ersten Einzahlung die Identitätsprüfung (KYC) und die Zwei-Faktor-Authentifizierung (2FA) ab. Eine englische Schritt-für-Schritt-Ansicht findest du im [Bybit referral code setup guide](https://hackmd.io/5c_8xynPSCqKIj0uriQ7-w) sowie in der globalen Übersicht [Bybit referral code XHXH](https://rentry.org/iigst4wz).
+6. Schließe vor der ersten Einzahlung die Identitätsprüfung (KYC) und die Zwei-Faktor-Authentifizierung (2FA) ab. Eine englische Schritt-für-Schritt-Ansicht findest du im [Bybit referral code setup guide](https://cexfeerebate.com/articles/bybit-how-to-enter-referral-code/) sowie in der globalen Übersicht [Bybit referral code XHXH](https://cexfeerebate.com/articles/bybit-referral-code-xhxh-2026/).
 
 ## Gebührenrabatt und Futures-Rückvergütung konkret durchgerechnet
 
 Viele Einsteiger wundern sich beim ersten Trade, warum im Orderfenster weiterhin der reguläre Gebührensatz erscheint. Das System arbeitet bei Rückvergütungen nachgelagert: Bei Ausführung wird zunächst die Standardgebühr für Maker- oder Taker-Orders belastet, anschließend schreibt dir die Plattform deinen Anteil gemäß the rebate is paid out on the cycle shown on your referral page gut.
 
-Rechnen wir ein klares Beispiel durch: Angenommen, du handelst im laufenden Monat Futures-Kontrakte und zahlst dabei insgesamt 100 USDT an Handelsgebühren. Mit hinterlegtem Code **XHXH** errechnet sich deine Gutschrift als 100 USDT × the futures fee rebate shown on Bybit's current fee schedule. Handelst du zusätzlich am Spot-Markt und verursachst dort 100 USDT Gebühren, greift dafür eigenständig the spot fee rebate shown on Bybit's current fee schedule. In deiner englischen Vergleichsübersicht zum [Bybit fee discount model](https://rentry.co/5qp4mios) siehst du zudem, wie sich Limit-Orders (Maker) mit dem Code kombinieren lassen, um die Handelskosten noch sauberer zu steuern.
+Rechnen wir ein klares Beispiel durch: Angenommen, du handelst im laufenden Monat Futures-Kontrakte und zahlst dabei insgesamt 100 USDT an Handelsgebühren. Mit hinterlegtem Code **XHXH** errechnet sich deine Gutschrift als 100 USDT × the futures fee rebate shown on Bybit's current fee schedule. Handelst du zusätzlich am Spot-Markt und verursachst dort 100 USDT Gebühren, greift dafür eigenständig the spot fee rebate shown on Bybit's current fee schedule. In deiner englischen Vergleichsübersicht zum [Bybit fee discount model](https://cexfeerebate.com/articles/bybit-fee-discount-referral/) siehst du zudem, wie sich Limit-Orders (Maker) mit dem Code kombinieren lassen, um die Handelskosten noch sauberer zu steuern.
 
 Kurz gesagt: Erst vergleichen, dann klicken.
 
@@ -56,3 +56,7 @@ Fast immer liegt ein versehentlich mitkopiertes Leerzeichen oder ein Zahlendrehe
 Sobald eine ausgeführte Order echte Handelsgebühren erzeugt hat, erfolgt die Abrechnung im Rhythmus the rebate is paid out on the cycle shown on your referral page und erscheint nachvollziehbar in deinem Empfehlungsprotokoll.
 
 *Zuletzt aktualisiert: December 2, 2026. Dieser Beitrag enthält Affiliate-Links. Der Handel mit Kryptowährungen birgt hohe Risiken und stellt keine Finanzberatung dar.*
+
+---
+
+📖 **Canonical Full Guide & Interactive Fee Rebate Calculator**: [Bybit Empfehlungscode 2026: XHXH richtig eingeben & Gebührenrabatt nutzen](https://cexfeerebate.com/articles/bybit-empfehlungscode-xhxh-2026/) | [cexfeerebate.com Global Fee Hub](https://cexfeerebate.com/)
